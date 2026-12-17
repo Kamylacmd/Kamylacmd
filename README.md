@@ -1,8 +1,10 @@
 <br/>
 <p align="left">
-    <img src="https://readme-typing-svg.demolab.com/?font=Arapey&weight=400&size=48&duration=3000&pause=1000&color=f1bebe&center=false&vCenter=true&repeat=false&width=700&height=40&lines=Hello!+I'm+Kamyla+Andrade" alt="Hello! I'm Kamyla Andrade" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Arapey&weight=400&size=48&duration=3000&pause=1000&color=f1bebe&center=false&vCenter=true&repeat=false&width=700&height=55&lines=Hello!+I'm+Kamyla+Andrade" alt="Hello! I'm Kamyla Andrade" />
     <br/>
-    <img src="https://readme-typing-svg.demolab.com/?font=Arapey&weight=400&size=30&duration=3000&pause=1500&color=549ab4&center=false&vCenter=true&repeat=false&width=400&height=35&lines=Full+Stack+Developer" alt="Full Stack Developer" />
+    <span style="color: #549ab4;">
+        <img src="https://readme-typing-svg.demolab.com/?font=Arapey&weight=400&size=30&duration=3000&pause=1000&color=549ab4&center=false&vCenter=true&repeat=false&width=400&height=35&lines=Full+Stack+Developer" alt="Full Stack Developer" />
+    </span>
 </p>
 
 <p align="left">
